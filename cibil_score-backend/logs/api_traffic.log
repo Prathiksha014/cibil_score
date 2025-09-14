@@ -1,0 +1,187 @@
+2025-09-08 10:29:46,431 | INFO | Path: /auth_token/
+Method: POST
+Duration: 0.02s
+Memory Used: 0.49 MB
+Bytes Sent: 203
+---------------------
+INFO Method: POST
+Status Code: 200
+Duration: 0.02s
+Memory Used: 62.60 MB
+Bytes Sent: 203
+Bytes Received: 37
+---------------------
+INFO Path: /auth_token/
+Client IP: 192.168.165.176
+Method: POST
+Status Code: 200
+Duration: 0.03s
+Memory Used: 62.12 MB
+Bytes Sent: 203
+Bytes Received: 37
+---------------------
+INFO Path: /auth_token/
+Client IP: 192.168.165.176
+Method: POST
+Status Code: 200
+Duration: 0.04s
+Memory Used: 61.55 MB
+Bytes Sent: 203
+Bytes Received: 37
+---------------------
+INFO Path: /auth_token/
+Client IP: 192.168.165.176
+Method: POST
+Status Code: 200
+Duration: 0.01s
+Memory Used: 62.03 MB
+Bytes Sent: 203
+Bytes Received: 37
+---------------------
+INFO Path: /auth_token/
+Client IP: 192.168.165.176
+Method: POST
+Status Code: 200
+Duration: 0.03s
+Memory Used: 62.24 MB
+Bytes Sent: 203
+Bytes Received: 37
+---------------------
+INFO Path: /auth_token/
+Client IP: 192.168.165.176
+Method: POST
+Status Code: 200
+Duration: 0.02s
+Memory Used: 62.07 MB
+Bytes Sent: 203
+Bytes Received: 37
+---------------------
+INFO Path: /auth_token/
+Client IP: 192.168.165.176
+Method: POST
+Status Code: 200
+Duration: 0.01s
+Memory Used: 62.28 MB
+Bytes Sent: 203
+Bytes Received: 37
+---------------------
+INFO Path: /
+Client IP: 192.168.167.1
+Method: GET
+Status Code: 404
+Duration: 0.52s
+Memory Used: 34.92 MB
+Bytes Sent: 2443
+Bytes Received: 0
+---------------------
+INFO Path: /favicon.ico
+Client IP: 192.168.167.1
+Method: GET
+Status Code: 404
+Duration: 0.04s
+Memory Used: 36.33 MB
+Bytes Sent: 2494
+Bytes Received: 0
+---------------------
+INFO Path: /auth_token/
+Client IP: 192.168.167.1
+Method: POST
+Status Code: 200
+Duration: 0.03s
+Memory Used: 46.55 MB
+Bytes Sent: 203
+Bytes Received: 35
+---------------------
+INFO Path: /auth_token/
+
+Client IP: 127.0.0.1
+Method: POST
+Status Code: 404
+Duration: 0.06s
+Memory Used: 56.93 MB
+Bytes Sent: 2769
+Bytes Received: 73
+---------------------
+INFO Path: /auth_token/
+Client IP: 127.0.0.1
+Method: POST
+Status Code: 200
+Duration: 0.08s
+Memory Used: 56.97 MB
+Bytes Sent: 203
+Bytes Received: 43
+---------------------
+INFO {'user_id': None, 'remote_ip': '127.0.0.1', 'method': 'POST', 'request_time_in': '2025-09-12 10:27:45', 'response_time_out': '2025-09-12 10:27:45', 'request_bandwidth': 43, 'response_bandwidth': 203, 'session_id': None, 'concurrent_sessions': None, 'mac_address': '2C:3B:70:DD:29:7E', 'user_agent': 'PostmanRuntime/7.37.3', 'status': 200, 'page_request': '/auth_token/', 'page_response': 'b\'{"success": true, "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJwYW5fY2FyZF9udW1iZXIiOiJBQkNERTEyMzRGIiwiZXhwIjoxNzU3NjUzNjY1fQ.R40ZEbBxNCwCclZvOz85cbEBtmWTpzAyUZIekn9TvFg", "expires_in_minutes": \'', 'user_page_request_time': 1757653065.480896, 'user_page_response_time': 1757653065.4818954, 'response_time_total': 0.00099945068359375, 'memory_used_mb': 11511.04296875}
+INFO Path: /auth_token/
+Client IP: 127.0.0.1
+Method: POST
+Status Code: 200
+Duration: 0.01s
+Memory Used: 56.53 MB
+Bytes Sent: 203
+Bytes Received: 43
+---------------------
+INFO 
+---- Traffic Log ----
+Timestamp           : 2025-09-12 10:30:17
+User ID             : None
+Remote IP           : 127.0.0.1
+Method              : POST
+Request Time In     : 2025-09-12 10:30:17
+Response Time Out   : 2025-09-12 10:30:17
+Request Bandwidth   : 43 bytes
+Response Bandwidth  : 203 bytes
+Session ID          : None
+Concurrent Sessions : None
+MAC Address         : 2C:3B:70:DD:29:7E
+User Agent          : PostmanRuntime/7.37.3
+Status              : 200
+Page Request        : /auth_token/
+Page Response       : b'{"success": true, "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJwYW5fY2FyZF9udW1iZXIiOiJBQkNERTEyMzRGIiwiZXhwIjoxNzU3NjUzODE3fQ.5aZAoQ7mRGrVBU5sEzsnF9gb8H2j1fuxV_dY2i3XvLg", "expires_in_minutes": '
+User Page Req Time  : 1757653217.944325
+User Page Resp Time : 1757653217.945327
+Response Time Total : 0.001002 seconds
+Memory Used         : 11409.05 MB
+---------------------
+
+INFO Path: /auth_token/
+Client IP: 127.0.0.1
+Method: POST
+Status Code: 200
+Duration: 0.02s
+Memory Used: 56.60 MB
+Bytes Sent: 203
+Bytes Received: 43
+---------------------
+INFO 
+---- Traffic Log ----
+Timestamp           : 2025-09-12 22:53:15
+User ID             : None
+Remote IP           : 127.0.0.1
+Method              : POST
+Request Time In     : 2025-09-12 22:53:15
+Response Time Out   : 2025-09-12 22:53:15
+Request Bandwidth   : 43 bytes
+Response Bandwidth  : 203 bytes
+Session ID          : None
+Concurrent Sessions : None
+MAC Address         : E4:6B:53:D7:62:C0
+User Agent          : PostmanRuntime/7.37.3
+Status              : 200
+Page Request        : /auth_token/
+Page Response       : b'{"success": true, "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJwYW5fY2FyZF9udW1iZXIiOiJBQkNERTEyMzRGIiwiZXhwIjoxNzU3Njk4Mzk1fQ.CJ8N9epZD0xkWC3bgFf84w7J35ENY-yjK9CgkN0nWhw", "expires_in_minutes": '
+User Page Req Time  : 1757697795.001124
+User Page Resp Time : 1757697795.004115
+Response Time Total : 0.002991 seconds
+Memory Used         : 11551.69 MB
+---------------------
+
+INFO Path: /auth_token/
+Client IP: 127.0.0.1
+Method: POST
+Status Code: 200
+Duration: 0.01s
+Memory Used: 56.59 MB
+Bytes Sent: 203
+Bytes Received: 43
+---------------------
